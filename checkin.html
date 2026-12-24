@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เช็กชื่อเข้าเรียน • Smart Student Schedule</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-container">
+    <main class="content no-nav">
+      <a href="index.html" class="back-link">← กลับหน้าหลัก</a>
+
+      <header class="page-header">
+        <div>
+          <h1 class="page-title">เช็กชื่อเข้าเรียน</h1>
+          <p class="page-subtitle">พฤหัสบดี 17 ธันวาคม 2569</p>
+        </div>
+      </header>
+
+      <!-- แถบสถานะเปิดเช็กชื่อ -->
+      <div class="status-banner">
+        <div class="status-banner-left">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.2">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+          </svg>
+          <div>
+            <div class="status-banner-title">เปิดให้เช็กชื่อ</div>
+            <div class="status-banner-sub">เหลือเวลาอีก 14 นาที</div>
+          </div>
+        </div>
+        <div class="live-clock">09:01</div>
+      </div>
+
+      <!-- การ์ดรายละเอียดวิชา -->
+      <section class="detail-card">
+        <h2 class="detail-card-title">การออกแบบเว็บไซต์</h2>
+        <div class="detail-row">
+          <span class="detail-label">ผู้สอน</span>
+          <span class="detail-value">อ. พิมพ์ชนก</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">ห้องเรียน</span>
+          <span class="detail-value">ห้อง 302</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">เวลาเรียน</span>
+          <span class="detail-value">09:00 - 10:30 น.</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">ระดับชั้น / กลุ่ม</span>
+          <span class="detail-value">ปวส. 2 • กลุ่ม 1</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">ช่วงเช็กชื่อ</span>
+          <span class="detail-value">08:55 - 09:15 น.</span>
+        </div>
+      </section>
+
+      <p class="helper-note">ตรวจสอบข้อมูลรายวิชาและห้องเรียนให้ถูกต้องก่อนกดยืนยัน</p>
+
+      <button id="save-checkin-btn" class="btn-primary" type="button" disabled>
+    ยืนยันเช็กชื่อ
+</button>
+      <a href="index.html" class="btn-secondary">กลับหน้าหลัก</a>
+    </main>
+  </div>
+  <script src="js/app.js"></script>
+
+<script type="module" src="./student-db.js"></script>
+
+</body>
+</html>

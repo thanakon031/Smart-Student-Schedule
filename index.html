@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>หน้าหลัก • Smart Student Schedule</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-container">
+    <main class="content">
+      <!-- ส่วนหัว -->
+      <header class="page-header">
+        <div>
+          <h1 class="page-title">สวัสดี ธนากร</h1>
+          <p class="page-subtitle">พฤหัสบดี 17 ธันวาคม 2569</p>
+        </div>
+        <div class="avatar-badge">ธ</div>
+      </header>
+
+      <!-- การ์ดคาบที่กำลังเรียน -->
+      <section class="hero-card">
+        <div class="hero-top">
+          <div>
+            <div class="status-pill-live">
+              <span class="status-dot"></span> กำลังเรียน
+            </div>
+            <h2>การออกแบบเว็บไซต์</h2>
+            <p>09:00 - 10:30 • ห้องคอม 302</p>
+          </div>
+          <div class="hero-icon-box">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            </svg>
+          </div>
+        </div>
+        <a href="checkin.html" class="hero-btn">
+          <span>เช็กชื่อเข้าเรียน</span>
+          <span>→</span>
+        </a>
+      </section>
+
+      <!-- คาบถัดไป -->
+      <div class="section-header">
+        <h2 class="section-title">คาบถัดไป</h2>
+        <a href="schedule.html" class="section-link">ดูตารางเรียน</a>
+      </div>
+
+      <section class="class-list">
+        <div class="class-card">
+          <div class="time-col">
+            <span>10:30</span>
+            <span class="end-time">12:00</span>
+          </div>
+          <div class="time-divider"></div>
+          <div class="class-info">
+            <div class="class-name">ระบบฐานข้อมูล</div>
+            <div class="class-room">ห้องคอม 304</div>
+          </div>
+        </div>
+
+        <div class="class-card">
+          <div class="time-col">
+            <span>13:00</span>
+            <span class="end-time">14:30</span>
+          </div>
+          <div class="time-divider muted"></div>
+          <div class="class-info">
+            <div class="class-name">ธุรกิจดิจิทัล</div>
+            <div class="class-room">ห้องเรียน 2 - 204</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- แจ้งเตือนการบ้าน -->
+      <a href="homework.html" class="alert-card">
+        <div>
+          <div class="alert-label">● การบ้านที่ต้องส่งวันนี้</div>
+          <div class="alert-title">ออกแบบหน้าเข้าสู่ระบบ</div>
+          <div class="alert-due">กำหนดส่ง 18:00 น.</div>
+        </div>
+        <span style="color:#D97706; font-weight:700; font-size:18px;">→</span>
+      </a>
+    </main>
+
+    <!-- เมนูด้านล่าง -->
+    <nav class="bottom-nav">
+      <a href="index.html" class="nav-item active">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>
+        <span>หน้าหลัก</span>
+      </a>
+      <a href="schedule.html" class="nav-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+        <span>ตารางเรียน</span>
+      </a>
+      <a href="checkin.html" class="nav-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+        <span>เช็กชื่อ</span>
+      </a>
+      <a href="homework.html" class="nav-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+        <span>การบ้าน</span>
+      </a>
+    </nav>
+  </div>
+
+<script type="module" src="./student-db.js"></script>
+
+</body>
+</html>

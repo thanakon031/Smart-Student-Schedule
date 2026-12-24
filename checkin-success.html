@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เช็กชื่อสำเร็จ • Smart Student Schedule</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-container">
+    <main class="content no-nav">
+      <!-- ไอคอนติ๊กถูกสีเขียว -->
+      <section class="success-hero">
+        <div class="success-icon-wrap">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+        <h1 class="page-title">เช็กชื่อสำเร็จ</h1>
+        <p class="page-subtitle">พฤหัสบดี 17 ธันวาคม 2569</p>
+      </section>
+
+      <!-- การ์ดสรุปการเช็กชื่อ -->
+      <section class="detail-card">
+        <h2 class="detail-card-title">การออกแบบเว็บไซต์</h2>
+        <div class="detail-row">
+          <span class="detail-label">ผู้สอน</span>
+          <span class="detail-value">อ. พิมพ์ชนก</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">ห้องเรียน</span>
+          <span class="detail-value">ห้อง 302</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">เวลาเรียน</span>
+          <span class="detail-value">09:00 - 10:30 น.</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">ระดับชั้น / กลุ่ม</span>
+          <span class="detail-value">ปวส. 2 • กลุ่ม 1</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">เวลาเช็กชื่อ</span>
+          <span class="detail-value" id="checked-in-time">09:01 น.</span>
+        </div>
+
+        <div style="text-align: center;">
+          <span class="badge-success-center">เข้าเรียนตรงเวลา</span>
+        </div>
+      </section>
+
+      <a href="index.html" class="btn-primary">กลับหน้าหลัก</a>
+    </main>
+  </div>
+  <script src="js/app.js"></script>
+
+<script type="module" src="./student-db.js"></script>
+
+</body>
+</html>
